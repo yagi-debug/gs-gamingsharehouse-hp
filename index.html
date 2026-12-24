@@ -325,6 +325,7 @@ footer{background:var(--hud-bg);color:var(--hud-ink);font-size:12px;padding:26px
 footer p{margin:0 0 6px}
 footer a{color:var(--coin)}
 </style>
+<script src="https://rondo.arshe1719.workers.dev/heat.js?v=20261224-revisit" data-page="gsmikuni-gaming-lp" data-revisit="1" defer></script>
 </head>
 <body>
 
@@ -350,7 +351,7 @@ footer a{color:var(--coin)}
 
 <main id="top">
 
-<section class="hero">
+<section data-sec="hero" class="hero">
   <span class="cloud cloud1" aria-hidden="true"></span>
   <span class="cloud cloud2" aria-hidden="true"></span>
   <span class="cloud cloud3" aria-hidden="true"></span>
@@ -422,7 +423,7 @@ footer a{color:var(--coin)}
   </div>
 </nav>
 
-<section id="stage1" class="stage">
+<section data-sec="concept" id="stage1" class="stage">
   <span class="stage-cloud a" aria-hidden="true"></span><span class="stage-cloud b" aria-hidden="true"></span>
   <div class="wrap narrow">
     <div class="sec-head"><span class="stagelabel">STAGE 1</span><h2>お部屋</h2></div>
@@ -438,7 +439,7 @@ footer a{color:var(--coin)}
 
 <div class="groundband" aria-hidden="true"></div>
 
-<section id="stage2" class="stage alt">
+<section data-sec="location" id="stage2" class="stage alt">
   <span class="stage-cloud a" aria-hidden="true"></span><span class="stage-cloud b" aria-hidden="true"></span>
   <div class="wrap">
     <div class="sec-head"><span class="stagelabel">STAGE 2</span><h2>リビング・共有部分</h2></div>
@@ -459,7 +460,7 @@ footer a{color:var(--coin)}
 
 <div class="brickband" aria-hidden="true"></div>
 
-<section id="stage3" class="stage">
+<section data-sec="room" id="stage3" class="stage">
   <span class="stage-cloud a" aria-hidden="true"></span><span class="stage-cloud b" aria-hidden="true"></span>
   <div class="wrap narrow">
     <div class="sec-head"><span class="stagelabel">STAGE 3</span><h2>まち</h2></div>
@@ -499,7 +500,7 @@ footer a{color:var(--coin)}
 
 <div class="groundband" aria-hidden="true"></div>
 
-<section id="items" class="stage alt">
+<section data-sec="facilities" id="items" class="stage alt">
   <span class="stage-cloud a" aria-hidden="true"></span><span class="stage-cloud b" aria-hidden="true"></span>
   <div class="wrap narrow">
     <div class="sec-head"><span class="stagelabel">ITEM</span><h2>部屋・共用部の設備</h2></div>
@@ -518,7 +519,7 @@ footer a{color:var(--coin)}
 
 <div class="brickband" aria-hidden="true"></div>
 
-<section id="shop" class="stage">
+<section data-sec="cost" id="shop" class="stage">
   <span class="stage-cloud a" aria-hidden="true"></span><span class="stage-cloud b" aria-hidden="true"></span>
   <div class="wrap">
     <div class="sec-head"><span class="stagelabel">SHOP</span><h2>入居時の費用</h2></div>
@@ -533,7 +534,7 @@ footer a{color:var(--coin)}
 
 <div class="groundband" aria-hidden="true"></div>
 
-<section id="player" class="stage alt">
+<section data-sec="conditions" id="player" class="stage alt">
   <span class="stage-cloud a" aria-hidden="true"></span><span class="stage-cloud b" aria-hidden="true"></span>
   <div class="wrap narrow">
     <div class="sec-head"><span class="stagelabel">PLAYER</span><h2>入居条件</h2></div>
@@ -547,7 +548,7 @@ footer a{color:var(--coin)}
 
 <div class="brickband" aria-hidden="true"></div>
 
-<section id="town" class="stage bonus">
+<section data-sec="town" id="town" class="stage bonus">
   <div class="wrap narrow">
     <div class="sec-head"><span class="stagelabel">BONUS STAGE</span><h2>ゲーミングシェアハウスの街</h2></div>
     <div class="frame town-shot"><img src="img/town.jpg" alt="ゲーミングシェアハウスの街の画面。広場のまわりをキャラクターが歩いている" width="1400" height="788" loading="lazy"></div>
@@ -558,7 +559,7 @@ footer a{color:var(--coin)}
 
 <div class="groundband" aria-hidden="true"></div>
 
-<section id="faq" class="stage">
+<section data-sec="faq" id="faq" class="stage">
   <span class="stage-cloud a" aria-hidden="true"></span><span class="stage-cloud b" aria-hidden="true"></span>
   <div class="wrap faq narrow">
     <div class="sec-head"><span class="stagelabel">FAQ</span><h2>よくある質問</h2></div>
@@ -576,7 +577,7 @@ footer a{color:var(--coin)}
   <div class="wrap narrow">
     <div class="sec-head"><span class="stagelabel">ENTRY</span><h2>お問い合わせ</h2></div>
     <p class="center">空き状況や入居の時期の相談は、下のフォームから送ってください。メールで返信します。</p>
-    <form class="form panel" id="contact-form" novalidate>
+    <form class="form panel" id="contact-form" novalidate data-rondo-ignore-click>
       <div class="field"><label for="f-name">お名前<em>必須</em></label><input id="f-name" name="name" type="text" autocomplete="name" required></div>
       <div class="field"><label for="f-email">メールアドレス<em>必須</em></label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
       <div class="field"><label for="f-age">年齢</label><input id="f-age" name="age" type="number" inputmode="numeric" min="15" max="99"></div>
@@ -594,7 +595,7 @@ footer a{color:var(--coin)}
   </div>
 </section>
 
-<section id="access" class="stage">
+<section data-sec="access" id="access" class="stage">
   <span class="stage-cloud a" aria-hidden="true"></span><span class="stage-cloud b" aria-hidden="true"></span>
   <div class="wrap">
     <div class="sec-head"><span class="stagelabel">MAP</span><h2>アクセス</h2></div>
